@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Narra · 5 部新剧角色音色 · 第五轮（12-17）</title>
+<style>
+:root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--tx:#e8e9ec;--mu:#9aa0ab;--acc:#e0a96d;--hi:#ff7a6b;--mid:#f0c060;--lo:#7d8594;--ok:#7cc49a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif}
+header{padding:22px 20px 10px;max-width:1280px;margin:0 auto}h1{font-size:20px;margin:0 0 8px}
+.lead{background:#1d2129;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
+.lead b{color:var(--acc)}.mu{color:var(--mu)}
+nav{position:sticky;top:0;z-index:5;background:rgba(15,17,21,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 20px;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--mu);text-decoration:none;margin-right:14px;font-size:13px}nav a:hover{color:var(--tx)}
+main{max-width:1280px;margin:0 auto;padding:0 20px 120px}
+section{margin-top:26px}h2{font-size:18px;margin:0 0 10px;padding-top:8px}h2 small{color:var(--mu);font-weight:400;margin-left:8px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(600px,1fr));gap:14px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.card.changed{border-color:var(--acc)}
+.top{display:flex;gap:12px;align-items:flex-start}
+.av{width:56px;height:56px;border-radius:50%;object-fit:cover;background:#2a2f3a;flex:none}
+.av.ph{display:flex;align-items:center;justify-content:center;color:var(--mu);font-size:12px}
+.nm{font-size:16px;font-weight:600}.nm small{color:var(--mu);font-weight:400;margin-left:6px}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:6px;border:1px solid var(--line);color:var(--mu);margin-left:6px;vertical-align:2px}
+.tag.l{color:var(--acc);border-color:var(--acc)}
+.role{color:var(--mu);font-size:13px;margin-top:2px}
+.line{font-size:12.5px;color:#c9ccd3;background:#12151b;border-radius:8px;padding:6px 9px;margin:8px 0 4px}
+.line div+div{margin-top:3px}.line i{color:var(--mu);font-style:normal}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}@media(max-width:700px){.cols{grid-template-columns:1fr}}
+.col h4{margin:2px 0 6px;font-size:13px;color:var(--mu);font-weight:500}
+.opt{border:1px solid var(--line);border-radius:9px;padding:7px 9px;margin-bottom:7px;cursor:pointer}
+.opt.sel{border-color:var(--acc);background:#211d17}
+.opt .h{display:flex;align-items:center;gap:6px}.opt input{accent-color:var(--acc);margin:0}
+.opt .vn{font-weight:600}.why{font-size:12.5px;color:#cfd6e4;margin:2px 0 4px}.d3{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);font-size:12px;color:var(--mu)}.d3 audio{margin-top:3px}.md{font-size:11px;border:1px solid var(--line);border-radius:5px;padding:0 5px;color:var(--mu)}.md.fish{color:#8fc7ff;border-color:#3d6a92}.cur{font-size:11px;color:#0f1115;background:var(--ok);border-radius:5px;padding:0 5px}
+.opt .d{color:var(--mu);font-size:12px;margin:2px 0 4px}
+.cl{font-size:11.5px;margin-top:2px}.cl.hi{color:var(--hi)}.cl.mid{color:var(--mid)}.cl.lo{color:var(--lo)}
+.fl{font-size:11.5px;color:var(--mid);margin-top:2px}
+audio{width:100%;height:32px}
+.opt.redo{border-style:dashed}.opt.redo .vn{color:var(--hi)}.opt.redo.sel{border-color:var(--hi);border-style:solid;background:#2a1716}
+.nt{width:100%;margin-top:6px;background:#0f1115;color:var(--tx);border:1px solid var(--line);border-radius:7px;padding:6px 8px;font-size:12.5px;display:none}.opt.redo.sel .nt{display:block}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#14171d;border-top:1px solid var(--line);padding:10px 20px;display:flex;gap:12px;align-items:center;z-index:6}
+.bar button{background:var(--acc);color:#1a1307;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px}
+.bar button.g{background:#2a2f3a;color:var(--tx)}
+#cnt{color:var(--mu)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:9}
+.modal.on{display:flex}.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;width:min(760px,92vw)}
+textarea{width:100%;height:50vh;background:#0f1115;color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:10px;font:13px/1.5 ui-monospace,Menlo,monospace}
+.box .row{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}
+</style></head><body>
+<header>
+<h1>Narra · 5 部新剧 · 角色音色 · 第五轮（12-17）</h1>
+<div class="lead"><b>第四轮你定下的埃丝特（新生成 es1）、书记员（鸡汤女压低 1 个半音）、戴兰（新生成专属声 dl5）已写进音色表。</b>这一页只有费尔德：你要「语速再快一些」。<br>
+每栏第一张是<b>「当前」</b>（Seed 沙哑男声，页面默认选它），下面是加快后的候选。<b>每张卡开头写了语速（字/秒）和比「当前」快多少</b>：「当前」是 3.7 字/秒（算法：试音句的字数 ÷ 去掉开头结尾静音后的时长，句内停顿算在里面，所以就是听起来的快慢；两句之间统一 0.7 秒的间隔不算）。<br>
+没有用后期直接变速（会有机器味）：Seed 的是演法指令要求说快 + Seed 合成时自带的语速参数；新生成的声是用 OmniVoice 复刻同一个声时把合成语速调快，或者干脆按「连珠炮的老律师」重新设计一个本来就说得快的声。新生成的卡下面另有「Drama 3 版」= 实时集会用的效果，Fish 会跟着参考的节奏念，一般比主播放稍慢一点，卡上也写了它的语速。人设 57 岁。</div>
+<div class="mu">用法和前几轮一样：点一条就是选它；还不满意就点「都不好，重出」并写想要什么（比如「再快一点」「4 号的声 + 1 号的速度」）。全部听完点「导出我的选择」，复制贴回来。<br>
+说明：试音句和人设提示词和前几轮一样，全部是干声、响度统一；每条都用本地 faster-whisper 转写核对过，再让能听音频的模型查电音、叠音、吞字，没过的不上页面。</div>
+</header>
+<nav id="nav"></nav>
+<main id="main"></main>
+<div class="bar"><button id="exp">导出我的选择</button><button class="g" id="rst">全部恢复「当前」</button><span id="cnt"></span></div>
+<div class="modal" id="mod"><div class="box"><div style="font-weight:600;margin-bottom:8px">我的选择（复制后贴回给我）</div><textarea id="out" readonly></textarea>
+<div class="row"><span id="cpok" class="mu" style="margin-right:auto"></span><button class="g" id="cls">关闭</button><button id="cpy">一键复制</button></div></div></div>
+<script>
+const D=[{"id": "toolate", "zh": "离婚 ·《离婚生效那天，金总才知道他签过字》", "en": "Too Late, Mr. Kingsley · toolate", "roles": [{"who": "Feld", "zh": "费尔德", "en": "Feld", "role": "57 岁 · 里德的私人律师，只在电话里出现", "lead": false, "narr": false, "avatar": null, "src": "ep1", "fx": "", "text": {"zh": ["里德，能撤。你没看就签的，我们申请撤销判决，一周就——", "我在听。你说撤，我今天就递。"], "en": ["Reid, we can undo this. You signed without reading. We file to set it aside, a week, tops—", "I'm listening. Say the word and I file today."]}, "c": {"zh": [{"k": 0, "name": "Hen 沙哑男声", "model": "Seed 3.0", "vid": "multi_male_hen_v3_uranus_bigtts", "cur": true, "desc": "听感：低沉干练男声，像 55 岁；音高约 188 Hz", "why": "【语速 3.7 字/秒（就是「当前」）】干练专业、语速快的中年男声，成片里加电话音也站得住。", "clash": [], "src": "aud/toolate.Feld.zh.zh_hen.mp3", "flag": false, "asr": "", "d3": "aud/toolate.Feld.zh.d3_hen.mp3"}, {"k": 1, "name": "Hen 沙哑男声（加快：演法指令 + Seed 自带语速 1.25）", "model": "Seed 3.0", "vid": "multi_male_hen_v3_uranus_bigtts｜speed=1.25｜加指令：57 岁的老律师，声音有岁数，但语速明显偏快：像在电话里连珠炮地交代事情，字字利落、句间几乎不停顿、不拖音、不拉长句尾", "cur": false, "desc": "听感：沉稳干练中年男声，像 50 岁；音高约 188 Hz", "why": "【语速 5.0 字/秒（比「当前」3.7 快 34%）】以「当前」为底：还是同一个沙哑男声，只是让它说快——演法指令写「57 岁老律师、像在电话里连珠炮地交代事情、句间几乎不停顿」，再把 Seed 合成时的语速设到 1.25。盲听反而比原来显老一点（36 → 40 岁），没有机器味。", "clash": [], "src": "aud/toolate.Feld.zh.zh_hen_f5_s125.mp3", "flag": false, "asr": ""}, {"k": 2, "name": "圣诞老人（加快：演法指令 + Seed 自带语速 1.3）", "model": "Seed 3.0", "vid": "multi_male_father-christmas_v3_uranus_bigtts｜speed=1.3｜加指令：57 岁的老律师，声音有岁数，但语速明显偏快：像在电话里连珠炮地交代事情，字字利落、句间几乎不停顿、不拖音、不拉长句尾", "cur": false, "desc": "听感：干练沉稳男声，像 55 岁；音高约 139 Hz", "why": "【语速 4.6 字/秒（比「当前」3.7 快 24%）】以第四轮的「圣诞老人」为底：第四轮那张只有 3.3 字/秒，这次同样的快语速指令 + Seed 合成语速 1.3，快了四成，年纪感还在。", "clash": [], "src": "aud/toolate.Feld.zh.zh_father-christmas_f5_s130.mp3", "flag": false, "asr": ""}, {"k": 3, "name": "第四轮新生成律师声（fd4）说快版", "model": "新生成 · 声音设计", "vid": "omni-fast:o_fd4（声 = r4 design fd4；OmniVoice 复刻 speed=1.2，参考文件 voice-1216-work/r5/omni/o_fd4.mp3）", "cur": false, "desc": "同一个声（Qwen3-TTS 声音设计 fd4），用 OmniVoice 复刻时把合成语速调到 1.2 倍（模型合成时的语速，不是事后变速）；听感：干练清晰中年男声，像 52 岁；音高约 219 Hz。原声描述：中文普通话男声，五十七岁的男人，声音明显有岁数：低沉、松弛、带烟嗓似的颗粒；语速偏快，干练、专业，有长辈的笃定，不油腻。", "why": "【语速 5.0 字/秒（比「当前」3.7 快 34%）；下面「Drama 3 版」语速 4.2 字/秒（比「当前」3.7 快 14%）】以第四轮「新生成 2 号」（fd4，五十七岁、低沉带颗粒）为底：同一个声，用 OmniVoice 复刻时把合成语速调到 1.2，盲听「粗犷沙哑有颗粒感」、自然 9 分。", "clash": [{"lv": "lo", "t": "全新生成，没有别的角色在用"}], "src": "aud/toolate.Feld.zh.of_o_fd4.mp3", "flag": false, "asr": "", "d3": "aud/toolate.Feld.zh.ff_o_fd4.mp3"}, {"k": 4, "name": "新声（fd2）说快版", "model": "新生成 · 声音设计", "vid": "omni-fast:o_fd2（声 = r4 design fd2；OmniVoice 复刻 speed=1.15，参考文件 voice-1216-work/r5/omni/o_fd2.mp3）", "cur": false, "desc": "同一个声（Qwen3-TTS 声音设计 fd2），用 OmniVoice 复刻时把合成语速调到 1.15 倍（模型合成时的语速，不是事后变速）；听感：低沉干练男声，像 52 岁；音高约 184 Hz。原声描述：中文普通话男声，五十七八岁的资深律师。男中音偏低，声音有分量、略带颗粒感，语速偏快、干脆；精明、可靠、见惯大场面。", "why": "【语速 5.3 字/秒（比「当前」3.7 快 42%）；下面「Drama 3 版」语速 4.9 字/秒（比「当前」3.7 快 32%）】新声（第四轮生成过但没上页面的 fd2：五十七八岁资深律师、男中音偏低、精明干脆）：它本来就是那批里说得最快的，再用 OmniVoice 调到 1.15，这几张里最快；Drama 3 版也将近 5 字/秒。", "clash": [{"lv": "lo", "t": "全新生成，没有别的角色在用"}], "src": "aud/toolate.Feld.zh.of_o_fd2.mp3", "flag": false, "asr": "", "d3": "aud/toolate.Feld.zh.ff_o_fd2.mp3"}, {"k": 5, "name": "新声（fd5）说快版", "model": "新生成 · 声音设计", "vid": "omni-fast:o_fd5（声 = r5 design fd5；OmniVoice 复刻 speed=1.15，参考文件 voice-1216-work/r5/omni/o_fd5.mp3）", "cur": false, "desc": "同一个声（Qwen3-TTS 声音设计 fd5），用 OmniVoice 复刻时把合成语速调到 1.15 倍（模型合成时的语速，不是事后变速）；听感：干练沉稳男声，像 57 岁；音高约 195 Hz。原声描述：中文普通话男声，五十七岁的私人律师，声音有岁数：中低音、略带沙哑。语速很快，像连珠炮，一口气把话说完，句子之间几乎不停顿，干脆利落、精明、不拖泥带水。", "why": "【语速 5.0 字/秒（比「当前」3.7 快 34%）；下面「Drama 3 版」语速 4.2 字/秒（比「当前」3.7 快 12%）】新声（这轮按「五十七岁、略带沙哑、语速很快像连珠炮」新设计的 fd5）：同样用 OmniVoice 调到 1.15，低沉沙哑、有颗粒，Drama 3 版的评语是「快速专业、克制有压迫感」。", "clash": [{"lv": "lo", "t": "全新生成，没有别的角色在用"}], "src": "aud/toolate.Feld.zh.of_o_fd5.mp3", "flag": false, "asr": "", "d3": "aud/toolate.Feld.zh.ff_o_fd5.mp3"}]}}]}];const KEY='nw8voice1216r5';
+const LS={get(){try{return localStorage.getItem(KEY)}catch(_){return null}},set(v){try{localStorage.setItem(KEY,v)}catch(_){}},del(){try{localStorage.removeItem(KEY)}catch(_){}}};
+let SEL=JSON.parse(LS.get()||'{}');
+const $=s=>document.querySelector(s);
+function e(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function rid(s,r){return s.id+'|'+r.who}
+function sel(s,r,lang){const v=(SEL[rid(s,r)]||{})[lang];return v==null?0:v}
+function render(){
+  $('#nav').innerHTML=D.map(s=>`<a href="#${s.id}">${e(s.zh)}</a>`).join('');
+  $('#main').innerHTML=D.map(s=>`<section id="${s.id}"><h2>${e(s.zh)}<small>${e(s.en)} · ${s.roles.length} 个角色</small></h2><div class="grid">${s.roles.map(r=>card(s,r)).join('')}</div></section>`).join('');
+  document.querySelectorAll('.opt').forEach(o=>o.addEventListener('click',ev=>{
+    if(ev.target.tagName==='AUDIO')return;
+    if(ev.target.classList.contains('nt')&&o.classList.contains('sel'))return;
+    const [sid,who,lang,k]=o.dataset.k.split('|');const id=sid+'|'+who;SEL[id]=SEL[id]||{};SEL[id][lang]=+k;
+    LS.set(JSON.stringify(SEL));
+    o.parentNode.querySelectorAll('.opt').forEach(x=>{x.classList.toggle('sel',x===o);x.querySelector('input').checked=(x===o)});
+    mark(o.closest('.card'));count();
+  }));
+  document.querySelectorAll('.nt').forEach(t=>t.addEventListener('input',()=>{const [sid,who,lang]=t.closest('.opt').dataset.k.split('|');const id=sid+'|'+who;SEL[id]=SEL[id]||{};SEL[id][lang+'N']=t.value.trim();LS.set(JSON.stringify(SEL));}));
+  document.querySelectorAll('.card').forEach(mark);count();
+  document.addEventListener('play',ev=>{document.querySelectorAll('audio').forEach(a=>{if(a!==ev.target)a.pause()})},true);
+}
+function card(s,r){
+  const av=r.avatar?`<img class="av" loading="lazy" src="${e(r.avatar)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'av ph',textContent:'无头像'}))">`:`<div class="av ph">${r.narr?'旁白':'无头像'}</div>`;
+  const tags=(r.lead?'<span class="tag l">主角</span>':'')+(r.fx?`<span class="tag">${e(r.fx)}</span>`:'')+(r.src==='quote'?'<span class="tag">第 1 集没台词 · 用试音词</span>':'');
+  const line=`<div class="line"><div><i>中</i> ${e(r.text.zh.join(' ／ '))}</div><div><i>英</i> ${e(r.text.en.join(' / '))}</div></div>`;
+  const col=(lang,title)=>`<div class="col"><h4>${title}</h4>${(r.c[lang]||[]).map(c=>opt(s,r,lang,c)).join('')}${redo(s,r,lang)}</div>`;
+  return `<div class="card" data-id="${e(rid(s,r))}"><div class="top">${av}<div><div class="nm">${e(r.zh)}<small>${e(r.en)}</small>${tags}</div><div class="role">${e(r.role)}</div></div></div>${line}<div class="cols">${col('zh','中文（Seed TTS / 新生成 / Fish Drama 3）')}</div></div>`;
+}
+function opt(s,r,lang,c){
+  const on=sel(s,r,lang)===c.k;
+  const cl=(c.clash||[]).map(x=>`<div class="cl ${x.lv}">${e(x.t)}</div>`).join('');
+  const fl=c.flag?`<div class="fl">转写核对有出入（听一下）：${e(c.asr)}</div>`:'';
+  return `<div class="opt${on?' sel':''}" data-k="${e(s.id+'|'+r.who+'|'+lang+'|'+c.k)}"><div class="h"><input type="radio" ${on?'checked':''}><span class="md ${c.model==='Fish Drama 3'?'fish':''}">${e(c.model)}</span><span class="vn">${e(c.name)}</span>${c.cur?'<span class="cur">当前（测试版现在用的）</span>':''}</div><div class="d">${e(c.desc)}</div>${c.why?`<div class="why">${c.cur?'第一轮推荐理由':'为什么挑'}：${e(c.why)}</div>`:''}<audio controls preload="none" src="${e(c.src)}"></audio>${c.d3?`<div class="d3"><span class="md fish">Drama 3 版</span> 实时集效果：Fish Drama 3 拿上面这条当参考再演一遍<audio controls preload="none" src="${e(c.d3)}"></audio></div>`:''}${cl}${fl}</div>`;
+}
+function redo(s,r,lang){const on=sel(s,r,lang)===-1;const nt=(SEL[rid(s,r)]||{})[lang+'N']||'';
+  return `<div class="opt redo${on?' sel':''}" data-k="${e(s.id+'|'+r.who+'|'+lang+'|-1')}"><div class="h"><input type="radio" ${on?'checked':''}><span class="vn">都不好，重出</span></div><div class="d">上面几个都不合适就点这里，我按备注再找几个新声给你试。</div><input class="nt" type="text" placeholder="想要什么样的声音（可不填，比如：更低沉、年纪大一点、别太甜）" value="${e(nt)}"></div>`;
+}
+function mark(el){const id=el.dataset.id;const v=SEL[id]||{};el.classList.toggle('changed',!!(v.zh||v.en))}
+function changes(){
+  const out=[];let nz=0,ne=0,nr=0;
+  D.forEach(s=>s.roles.forEach(r=>{const v=SEL[rid(s,r)]||{};const z=v.zh||0,n=v.en||0;if(!z&&!n)return;
+    const nm=(L,k)=>{const c=L.find(c=>c.k===k)||{};return (c.model?c.model+' · ':'')+(c.name||'')+(c.vid?'〔'+c.vid+'〕':'')};const RD=lang=>{const t=v[lang+'N'];return '都不好，重出'+(t?'（想要：'+t+'）':'（没写要求）')};const name=k=>k===-1?RD('zh'):nm(r.c.zh,k), nameE=k=>k===-1?RD('en'):nm(r.c.en,k);
+    if(z)nz++;if(n)ne++;if(z===-1)nr++;if(n===-1)nr++;
+    out.push(`${s.zh}（${s.id}）/ ${r.zh}（${r.who}）/ 中文：${z===-1?name(-1):z?name(0)+' → '+name(z):'不变'}`)}));
+  return {out,nz,ne,nr};
+}
+function count(){const c=changes();$('#cnt').textContent=c.out.length?`已改 ${c.out.length} 个角色${c.nr?'（其中 '+c.nr+' 个还要重出）':''}`:'还没改，全部是当前声'}
+$('#exp').onclick=()=>{const c=changes();const head=`【5 部新剧 · 角色音色 1216 · 第五轮】\n共改 ${c.out.length} 个角色（中文）${c.nr?'（其中 '+c.nr+' 处都不好、要重出）':''}；没列的保持「当前」（这一页只有费尔德）。格式：剧（剧 id）/ 角色（角色 id）/ 中文。\n`;
+  $('#out').value=head+(c.out.length?'\n'+c.out.map((x,i)=>(i+1)+'. '+x).join('\n'):'\n（没有改动，全部保持当前）');$('#mod').classList.add('on');$('#cpok').textContent=''};
+$('#cls').onclick=()=>$('#mod').classList.remove('on');
+$('#cpy').onclick=async()=>{const t=$('#out');try{await navigator.clipboard.writeText(t.value)}catch(_){t.select();document.execCommand('copy')}$('#cpok').textContent='已复制'};
+$('#rst').onclick=()=>{if(confirm('把所有角色都恢复成「当前」？')){SEL={};LS.del();render()}};
+render();
+</script></body></html>
